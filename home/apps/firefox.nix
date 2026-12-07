@@ -4,6 +4,11 @@
   programs.firefox = {
     enable = true;
 
+    # macOS 27 protects ~/Library/Application Support/Firefox so that only
+    # Mozilla-signed builds can read it. Nix builds are not signed by Mozilla,
+    # so point Firefox at its own app-data directory instead.
+    configPath = "Library/Application Support/org.nixos.firefox";
+
     policies = {
       DisablePocket = true;
       DisableTelemetry = true;
