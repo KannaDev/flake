@@ -1,4 +1,4 @@
-{pkgs, ...}: {
+{ pkgs, ... }: {
   imports = [
     ../../modules/dock.nix
     # ./finder.nix
@@ -20,13 +20,13 @@
 
   environment.variables.HOMEBREW_GIT_PATH = "${pkgs.git}/bin/git";
 
-  programs.fish.enable = true;
+  home-manager.users.hazel.imports = [
+    ({ config, ... }: {
+      home.homeDirectory = "/Users/${config.home.username}";
 
-  home-manager.users.hazel = {
-    imports = [
-      ../../home/home.nix
-      ./home.nix
-      ./apps.nix
-    ];
-  };
+      targets.darwin.linkApps.enable = false;
+      targets.darwin.copyApps.enable = true;
+    })
+    ./apps.nix
+  ];
 }
