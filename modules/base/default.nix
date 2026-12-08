@@ -1,7 +1,9 @@
-{ catppuccin, pkgs, ... }:
-
 {
-  imports = [ ./nix ];
+  catppuccin,
+  pkgs,
+  ...
+}: {
+  imports = [./nix];
 
   nixpkgs.config.allowUnfree = true;
   programs.fish.enable = true;
@@ -12,8 +14,7 @@
     sharedModules = [
       catppuccin.homeModules.catppuccin
       (
-        { config, ... }:
-        {
+        {config, ...}: {
           home.sessionVariables.SOPS_AGE_KEY_FILE = "${config.home.homeDirectory}/.config/sops/age/keys.txt";
         }
       )

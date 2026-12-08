@@ -2,7 +2,7 @@
 
 {
   programs.vscode = {
-    enable = true;
+    enable = false;
     mutableExtensionsDir = false;
     profiles.default.extensions = with pkgs.vscode-extensions; [
       catppuccin.catppuccin-vsc

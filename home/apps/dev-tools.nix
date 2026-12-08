@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-{
+{pkgs, ...}: {
   programs.git = {
     enable = true;
     settings = {
@@ -45,6 +43,5 @@
     enable = true;
   };
 
-  home.packages = [ pkgs.wget ];
-
+  home.packages = [pkgs.wget pkgs.nixd pkgs.nil pkgs.alejandra pkgs.go];
 }
