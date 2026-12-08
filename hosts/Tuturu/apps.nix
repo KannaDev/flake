@@ -3,7 +3,7 @@
     kdePackages.kate
     steam
     xivlauncher
-    zed
+    zed_editor
     vesktop
   ];
 }
