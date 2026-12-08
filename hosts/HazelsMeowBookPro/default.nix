@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-{
+{pkgs, ...}: {
   imports = [
     ../../modules/dock.nix
     # ./finder.nix
@@ -29,7 +27,6 @@
       ../../home/home.nix
       ./home.nix
       ./apps.nix
-
     ];
   };
 }

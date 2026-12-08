@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-{
+{pkgs, ...}: {
   networking.hostName = "Hydaelyn";
   networking.networkmanager.enable = true;
 
@@ -15,8 +13,10 @@
 
   programs.fish.enable = true;
 
+  
+
   home-manager.users.hazel = {
-    imports = [ ../../home/home.nix ];
+    imports = [../../home/home.nix];
     home.homeDirectory = "/home/hazel";
   };
 

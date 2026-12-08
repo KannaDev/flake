@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-{
+{pkgs, ...}: {
   catppuccin.kitty.enable = true;
 
   programs.kitty = {

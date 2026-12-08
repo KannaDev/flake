@@ -1,5 +1,3 @@
-{ ... }:
-
-{
+{...}: {
   home.homeDirectory = "/home/hazel";
 }

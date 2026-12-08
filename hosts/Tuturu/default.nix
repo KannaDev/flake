@@ -1,10 +1,7 @@
 # Edit this configuration file to define what should be installed on
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
-
-{ config, pkgs, ... }:
-
-{
+{...}: {
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
@@ -153,6 +150,6 @@
   system.stateVersion = "26.05"; # Did you read the comment?
 
   hardware.graphics.enable = true;
-  services.xserver.videoDrivers = [ "nvidia" ];
+  services.xserver.videoDrivers = ["nvidia"];
   hardware.nvidia.open = true; # see the note above
 }

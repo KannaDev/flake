@@ -1,6 +1,4 @@
-{ config, ... }:
-
-{
+{config, ...}: {
   home.homeDirectory = "/Users/${config.home.username}";
 
   targets.darwin.linkApps.enable = false;
