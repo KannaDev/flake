@@ -19,7 +19,8 @@
       {app = "/System/Applications/Messages.app";}
       {app = "/Applications/1Password.app";}
       {app = "${config.system.primaryUserHome}/Applications/Home Manager Apps/Spotify.app";}
-      {app = "${config.system.primaryUserHome}/Applications/Home Manager Apps/Visual Studio Code.app";}
+      {app = "/Applications/Zed.app";}
+      {app = "/Applications/Steam.app";}
     ];
   };
 }
