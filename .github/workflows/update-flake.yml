@@ -2,8 +2,8 @@ name: Update Flake Inputs
 
 on:
   schedule:
-    # Run daily at 00:00 UTC
-    - cron: "0 0 * * *"
+    # Run weekly on Mondays at 00:00 UTC
+    - cron: "0 0 * * 1"
   workflow_dispatch: # allows manual triggering
 
 env:
