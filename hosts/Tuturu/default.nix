@@ -1,12 +1,13 @@
-{ ... }: {
+{...}: {
   imports = [
     # Include the results of the hardware scan.
     ./hardware-configuration.nix
     ./1password.nix
+    ./fans.nix
   ];
 
   home-manager.users.hazel.imports = [
-    { home.homeDirectory = "/home/hazel"; }
+    {home.homeDirectory = "/home/hazel";}
     ./apps.nix
   ];
 
@@ -62,6 +63,7 @@
     extraGroups = [
       "networkmanager"
       "wheel"
+      "docker"
     ];
   };
 
@@ -72,9 +74,11 @@
   services.tailscale.enable = true;
   services.tailscale.openFirewall = true;
 
+  virtualisation.docker.enable = true;
+
   system.stateVersion = "26.05"; # Did you read the comment?
 
   hardware.graphics.enable = true;
-  services.xserver.videoDrivers = [ "nvidia" ];
+  services.xserver.videoDrivers = ["nvidia"];
   hardware.nvidia.open = true;
 }
