@@ -13,8 +13,6 @@
 
   programs.fish.enable = true;
 
-  
-
   home-manager.users.hazel = {
     imports = [../../home/home.nix];
     home.homeDirectory = "/home/hazel";

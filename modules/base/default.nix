@@ -2,8 +2,7 @@
   catppuccin,
   pkgs,
   ...
-}:
-{
+}: {
   imports = [
     ./nix
     ../home-manager.nix
@@ -17,7 +16,7 @@
     useUserPackages = true;
     sharedModules = [
       catppuccin.homeModules.catppuccin
-      ({ config, ... }: {
+      ({config, ...}: {
         home.sessionVariables.SOPS_AGE_KEY_FILE = "${config.home.homeDirectory}/.config/sops/age/keys.txt";
       })
     ];

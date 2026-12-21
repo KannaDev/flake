@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{pkgs, ...}: {
   imports = [
     ../../modules/dock.nix
     # ./finder.nix
@@ -21,7 +21,7 @@
   environment.variables.HOMEBREW_GIT_PATH = "${pkgs.git}/bin/git";
 
   home-manager.users.hazel.imports = [
-    ({ config, ... }: {
+    ({config, ...}: {
       home.homeDirectory = "/Users/${config.home.username}";
 
       targets.darwin.linkApps.enable = false;
