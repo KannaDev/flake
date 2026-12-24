@@ -102,5 +102,10 @@
 
     # Python tooling
     pkgs.python3
+    pkgs.pipx
+
+    # Rust tooling
+    pkgs.rustup
+    pkgs.rust-analyzer
   ];
 }
