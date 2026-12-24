@@ -99,5 +99,8 @@
     pkgs.pnpm
     pkgs.prettier
     pkgs.eslint
+
+    # Python tooling
+    pkgs.python3
   ];
 }
