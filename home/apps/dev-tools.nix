@@ -20,13 +20,10 @@ in
       user.name = "Hazel T";
       user.email = "hazel@hazie.uk";
       gpg.ssh.allowedSignersFile = "${home}/.ssh/allowed_signers";
+      pull.rebase = true;
     };
     signing = {
-      key =
-        if yubikey.useHybridKey then
-          "${home}/.ssh/yk_hybrid.pub"
-        else
-          "${home}/.ssh/yk_p384.pub";
+      key = if yubikey.useHybridKey then "${home}/.ssh/yk_hybrid.pub" else "${home}/.ssh/yk_p384.pub";
       format = "ssh";
       signer = "${gitSigner}";
       signByDefault = true;
