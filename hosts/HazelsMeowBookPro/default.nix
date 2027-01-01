@@ -36,6 +36,14 @@
       "xiv-on-mac"
       "zed"
     ];
+    brews = [
+      "openssh"
+      "ykman"
+      {
+        name = "yubikey-agent";
+        start_service = true;
+      }
+    ];
   };
 
   environment.variables.HOMEBREW_GIT_PATH = "${pkgs.git}/bin/git";
